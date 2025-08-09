@@ -38,7 +38,7 @@ std::vector<bool> getPrimes(unsigned long int limit) {
 			}
 			//Algorithm 3.2
 			else if ( (inv[s] % 6) == 1) { //*2
-				limitX = ceil(sqrt(n)/3);
+				limitX = ceil(sqrt(n/3));
 				limitY = ceil(sqrt(n));
 				for (unsigned long x = 1; x <= limitX; x++ ) //*3
 					for (unsigned long y = 1; y <= limitY; y++ )
